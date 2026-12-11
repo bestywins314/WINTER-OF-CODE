@@ -1,0 +1,11 @@
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly
+ipykernel==7.4.0
+
+# if you clone the repo and want to run repos code then you need above packages in a text file names "requirement" and you can install using follwoing commands in bash.
+python3 -m venv .myenv
+source .myenv/bin/activate
+python -m pip install -r requirements.txt 
