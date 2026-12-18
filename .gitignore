@@ -2,4 +2,4 @@
 __pycache__/
 *.pyc
 rough.py
-
+./test
